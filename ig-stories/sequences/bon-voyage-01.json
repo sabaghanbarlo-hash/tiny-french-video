@@ -1,0 +1,85 @@
+{
+  "id": "bon-voyage-01",
+  "order": 54,
+  "title": "bon voyage - have a good trip",
+  "level": "A1",
+  "scene": "station",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“Have a good trip”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "bon voyage",
+      "pron": "bon vwa-YAZH",
+      "en": "have a good trip",
+      "pos": "phrase",
+      "example": {
+        "fr": "Bon voyage, Adrien !",
+        "pron": "bon vwa-YAZH a-dree-AN",
+        "en": "Have a good trip, Adrien!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "station",
+      "title": "Bon voyage · Have a good trip",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Ton train part bientôt !",
+          "en": "Your train leaves soon!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Oui ! À bientôt, Marinette !",
+          "en": "Yes! See you soon, Marinette!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Bon voyage !",
+          "en": "Have a good trip!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "bon voyage",
+      "question": "What does this mean?",
+      "options": [
+        "Welcome",
+        "Have a good trip",
+        "Cheers",
+        "Congratulations"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "bon voyage",
+      "pron": "bon vwa-YAZH",
+      "en": "Have a good trip",
+      "note": [
+        "Same words as in English, but say it the French way.",
+        "Say it to anyone leaving on a trip."
+      ],
+      "cta": "Watch our latest Reel for more everyday French"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-21T14:00:00+00:00"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "cest-tres-beau-01",
+  "order": 51,
+  "title": "c'est très beau - it's very beautiful",
+  "level": "A1",
+  "scene": "park",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's very beautiful”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "c'est très beau",
+      "pron": "say tray BOH",
+      "en": "it's very beautiful",
+      "pos": "phrase",
+      "example": {
+        "fr": "Paris, c'est très beau !",
+        "pron": "pa-REE say tray BOH",
+        "en": "Paris is very beautiful!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "park",
+      "title": "C'est très beau · It's very beautiful",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Regarde le parc !",
+          "en": "Look at the park!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Oh, c'est très beau !",
+          "en": "Oh, it's very beautiful!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "J'adore cet endroit.",
+          "en": "I love this place."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "c'est très beau",
+      "question": "What does this mean?",
+      "options": [
+        "It's very expensive",
+        "It's very beautiful",
+        "It's very far",
+        "It's very small"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "c'est très beau",
+      "pron": "say tray BOH",
+      "en": "It's very beautiful",
+      "note": [
+        "Feminine nouns take belle: la ville est très belle.",
+        "Très means very."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: bonne chance (good luck)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-18T14:00:00+00:00"
+}

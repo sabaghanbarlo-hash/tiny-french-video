@@ -1,0 +1,86 @@
+{
+  "id": "jai-chaud-01",
+  "order": 47,
+  "title": "j'ai chaud - I'm hot",
+  "level": "A1",
+  "scene": "apartment",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I'm hot”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "j'ai chaud",
+      "pron": "zhay SHOH",
+      "en": "I'm hot",
+      "pos": "phrase",
+      "example": {
+        "fr": "J'ai chaud, ouvre la fenêtre !",
+        "pron": "zhay SHOH oo-vruh la fuh-NET-ruh",
+        "en": "I'm hot, open the window!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "apartment",
+      "title": "J'ai chaud · I'm hot",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "J'ai chaud !",
+          "en": "I'm hot!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Moi aussi. J'ouvre la fenêtre.",
+          "en": "Me too. I'll open the window."
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Merci !",
+          "en": "Thanks!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "j'ai chaud",
+      "question": "What does this mean?",
+      "options": [
+        "I'm hungry",
+        "I'm hot",
+        "I'm thirsty",
+        "I'm cold"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "j'ai chaud",
+      "pron": "zhay SHOH",
+      "en": "I'm hot",
+      "note": [
+        "To feel hot or cold, French says j'ai (I have): j'ai chaud.",
+        "Not je suis chaud, which means something else."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: j'ai froid (I'm cold)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-14T14:00:00+00:00"
+}

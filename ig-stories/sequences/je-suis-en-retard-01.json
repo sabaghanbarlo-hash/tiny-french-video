@@ -1,0 +1,86 @@
+{
+  "id": "je-suis-en-retard-01",
+  "order": 50,
+  "title": "je suis en retard - I'm late",
+  "level": "A1",
+  "scene": "station",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I'm late”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "je suis en retard",
+      "pron": "zhuh swee zon ruh-TAR",
+      "en": "I'm late",
+      "pos": "phrase",
+      "example": {
+        "fr": "Je suis en retard pour le train !",
+        "pron": "zhuh swee zon ruh-TAR poor luh TRAN",
+        "en": "I'm late for the train!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "station",
+      "title": "Je suis en retard · I'm late",
+      "lines": [
+        {
+          "speaker": "Adrien",
+          "fr": "Je suis en retard !",
+          "en": "I'm late!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Cours ! Le train part dans deux minutes.",
+          "en": "Run! The train leaves in two minutes."
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Merci, à ce soir !",
+          "en": "Thanks, see you tonight!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "je suis en retard",
+      "question": "What does this mean?",
+      "options": [
+        "I'm lost",
+        "I'm tired",
+        "I'm late",
+        "I'm sorry"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "fr": "je suis en retard",
+      "pron": "zhuh swee zon ruh-TAR",
+      "en": "I'm late",
+      "note": [
+        "Retard means delay. Être en retard = to be late.",
+        "The opposite: je suis à l'heure = I'm on time."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: c'est très beau (it's very beautiful)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-17T14:00:00+00:00"
+}

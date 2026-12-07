@@ -1,0 +1,86 @@
+{
+  "id": "je-suis-desole-01",
+  "order": 45,
+  "title": "je suis désolé - I'm sorry",
+  "level": "A1",
+  "scene": "classroom",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I'm sorry”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "je suis désolé",
+      "pron": "zhuh swee day-zo-LAY",
+      "en": "I'm sorry",
+      "pos": "phrase",
+      "example": {
+        "fr": "Je suis désolé, Marinette.",
+        "pron": "zhuh swee day-zo-LAY ma-ree-NET",
+        "en": "I'm sorry, Marinette."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "classroom",
+      "title": "Je suis désolé · I'm sorry",
+      "lines": [
+        {
+          "speaker": "Adrien",
+          "fr": "Je suis désolé, j'ai oublié !",
+          "en": "I'm sorry, I forgot!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Ce n'est pas grave.",
+          "en": "It's not a big deal."
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Merci !",
+          "en": "Thanks!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "je suis désolé",
+      "question": "What does this mean?",
+      "options": [
+        "I'm late",
+        "I'm tired",
+        "I'm sorry",
+        "I'm lost"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "fr": "je suis désolé",
+      "pron": "zhuh swee day-zo-LAY",
+      "en": "I'm sorry",
+      "note": [
+        "A woman writes je suis désolée. It sounds the same.",
+        "For small bumps in a crowd, pardon is enough."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: c'est bon (it's good)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-12T14:00:00+00:00"
+}

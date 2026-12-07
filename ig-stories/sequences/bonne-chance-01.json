@@ -1,0 +1,86 @@
+{
+  "id": "bonne-chance-01",
+  "order": 52,
+  "title": "bonne chance - good luck",
+  "level": "A1",
+  "scene": "classroom",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“Good luck”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "bonne chance",
+      "pron": "bun SHONS",
+      "en": "good luck",
+      "pos": "phrase",
+      "example": {
+        "fr": "Bonne chance pour l'examen !",
+        "pron": "bun SHONS poor leg-za-MAN",
+        "en": "Good luck for the exam!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "classroom",
+      "title": "Bonne chance · Good luck",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Mon examen est demain.",
+          "en": "My exam is tomorrow."
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Bonne chance, Marinette !",
+          "en": "Good luck, Marinette!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Merci, j'en ai besoin !",
+          "en": "Thanks, I need it!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "bonne chance",
+      "question": "What does this mean?",
+      "options": [
+        "Good night",
+        "Good idea",
+        "Good luck",
+        "Good evening"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "fr": "bonne chance",
+      "pron": "bun SHONS",
+      "en": "Good luck",
+      "note": [
+        "Chance means luck here.",
+        "Before a performance, people say merde ! It means break a leg."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: tout droit (straight ahead)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-19T14:00:00+00:00"
+}

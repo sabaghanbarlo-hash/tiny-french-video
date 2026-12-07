@@ -1,0 +1,86 @@
+{
+  "id": "cest-bon-01",
+  "order": 46,
+  "title": "c'est bon - it's good",
+  "level": "A1",
+  "scene": "restaurant",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's good”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "c'est bon",
+      "pron": "say BON",
+      "en": "it's good",
+      "pos": "phrase",
+      "example": {
+        "fr": "La soupe, c'est bon !",
+        "pron": "la soop say BON",
+        "en": "The soup, it's good!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "restaurant",
+      "title": "C'est bon · It's good",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Goûte la soupe !",
+          "en": "Taste the soup!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Mmm, c'est bon !",
+          "en": "Mmm, it's good!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Merci !",
+          "en": "Thanks!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "c'est bon",
+      "question": "What does this mean?",
+      "options": [
+        "It's far",
+        "It's cold",
+        "It's late",
+        "It's good"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "reveal",
+      "answer_label": "D",
+      "fr": "c'est bon",
+      "pron": "say BON",
+      "en": "It's good",
+      "note": [
+        "A casual way to say something tastes good.",
+        "Stronger: c'est délicieux !"
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: j'ai chaud (I'm hot)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-13T14:00:00+00:00"
+}

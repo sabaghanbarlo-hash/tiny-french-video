@@ -1,0 +1,86 @@
+{
+  "id": "jai-froid-01",
+  "order": 48,
+  "title": "j'ai froid - I'm cold",
+  "level": "A1",
+  "scene": "street",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I'm cold”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "j'ai froid",
+      "pron": "zhay FRWAH",
+      "en": "I'm cold",
+      "pos": "phrase",
+      "example": {
+        "fr": "J'ai froid aux mains.",
+        "pron": "zhay FRWAH oh MAN",
+        "en": "My hands are cold."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "street",
+      "title": "J'ai froid · I'm cold",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "J'ai froid !",
+          "en": "I'm cold!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Prends mon écharpe.",
+          "en": "Take my scarf."
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Merci, Adrien !",
+          "en": "Thanks, Adrien!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "j'ai froid",
+      "question": "What does this mean?",
+      "options": [
+        "I'm hot",
+        "I'm sleepy",
+        "I'm sad",
+        "I'm cold"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "reveal",
+      "answer_label": "D",
+      "fr": "j'ai froid",
+      "pron": "zhay FRWAH",
+      "en": "I'm cold",
+      "note": [
+        "Weather is different: il fait froid = it's cold out.",
+        "Same pattern as j'ai chaud."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: une table pour deux (a table for two)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-15T14:00:00+00:00"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "sil-te-plait-01",
+  "order": 43,
+  "title": "s'il te plaît - please",
+  "level": "A1",
+  "scene": "cafe",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“Please”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "s'il te plaît",
+      "pron": "seel tuh PLAY",
+      "en": "please",
+      "pos": "phrase",
+      "example": {
+        "fr": "Un café, s'il te plaît.",
+        "pron": "un ka-FAY seel tuh PLAY",
+        "en": "A coffee, please."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "cafe",
+      "title": "S'il te plaît · Please",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Tu peux m'aider, s'il te plaît ?",
+          "en": "Can you help me, please?"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Bien sûr !",
+          "en": "Of course!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Merci, Adrien !",
+          "en": "Thanks, Adrien!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "s'il te plaît",
+      "question": "What does this mean?",
+      "options": [
+        "Thank you",
+        "Please",
+        "Sorry",
+        "Excuse me"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "s'il te plaît",
+      "pron": "seel tuh PLAY",
+      "en": "Please",
+      "note": [
+        "S'il te plaît is for friends. S'il vous plaît is formal.",
+        "Both mean please."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: j'ai besoin d'aide (I need help)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-10T14:00:00+00:00"
+}
