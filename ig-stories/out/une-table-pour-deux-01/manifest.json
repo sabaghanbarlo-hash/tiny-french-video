@@ -1,0 +1,187 @@
+{
+  "id": "une-table-pour-deux-01",
+  "title": "une table pour deux - a table for two",
+  "level": "A1",
+  "order": 49,
+  "approved": true,
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-16T14:00:00+00:00",
+  "timezone": "UTC",
+  "ready_to_publish": true,
+  "qc": {
+    "errors": [],
+    "warnings": [
+      "clip is 12.6s (target 5-12s)"
+    ],
+    "checks": [
+      {
+        "check": "example sentence contains the target word",
+        "ok": true
+      },
+      {
+        "check": "conversation uses the target word",
+        "ok": true
+      },
+      {
+        "check": "quiz has 3-4 unique options and exactly one valid correct answer",
+        "ok": true
+      },
+      {
+        "check": "quiz correct option equals the taught meaning",
+        "ok": true
+      },
+      {
+        "check": "reveal slide matches the quiz answer",
+        "ok": true
+      },
+      {
+        "check": "reveal slide repeats the same word",
+        "ok": true
+      },
+      {
+        "check": "audio transcript == subtitles (both generated from the same text)",
+        "ok": true
+      }
+    ],
+    "uncertain": [
+      "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+      "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+      "Level label A1 is a judgement call; there is no official CEFR word list."
+    ],
+    "notes": [
+      "Automated checks only prove internal consistency. They cannot prove the French is natural or correct.",
+      "Pronunciation hints are approximate English-style respellings and were not machine-checked."
+    ],
+    "french_verified": false,
+    "status": "ready"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "type": "intro",
+      "kind": "image",
+      "file": "01-intro.jpg",
+      "content": {
+        "kicker": "Today's tiny word",
+        "headline": [
+          "How do you say",
+          "“A table for two”",
+          "in French?"
+        ],
+        "sub": "Tap to find out"
+      }
+    },
+    {
+      "n": 2,
+      "type": "word",
+      "kind": "image",
+      "file": "02-word.jpg",
+      "content": {
+        "fr": "une table pour deux",
+        "pron": "oon TAH-bluh poor DUH",
+        "en": "a table for two",
+        "pos": "phrase",
+        "example": {
+          "fr": "Une table pour deux, s'il vous plaît.",
+          "pron": "oon TAH-bluh poor DUH seel voo PLAY",
+          "en": "A table for two, please."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "type": "convo",
+      "kind": "video",
+      "file": "03-convo.mp4",
+      "poster": "03-convo-poster.jpg",
+      "duration": 12.6,
+      "size_mb": 0.42,
+      "audio": "real_voice",
+      "audio_transcript": [
+        "On mange ici ?",
+        "Oui ! Une table pour deux, s'il vous plaît.",
+        "Merci, Adrien !"
+      ],
+      "subtitles": [
+        {
+          "fr": "On mange ici ?",
+          "en": "Shall we eat here?"
+        },
+        {
+          "fr": "Oui ! Une table pour deux, s'il vous plaît.",
+          "en": "Yes! A table for two, please."
+        },
+        {
+          "fr": "Merci, Adrien !",
+          "en": "Thanks, Adrien!"
+        }
+      ],
+      "content": {
+        "scene": "restaurant",
+        "title": "Une table pour deux · A table for two",
+        "lines": [
+          {
+            "speaker": "Marinette",
+            "fr": "On mange ici ?",
+            "en": "Shall we eat here?"
+          },
+          {
+            "speaker": "Adrien",
+            "fr": "Oui ! Une table pour deux, s'il vous plaît.",
+            "en": "Yes! A table for two, please."
+          },
+          {
+            "speaker": "Marinette",
+            "fr": "Merci, Adrien !",
+            "en": "Thanks, Adrien!"
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "quiz",
+      "kind": "image",
+      "file": "04-quiz.jpg",
+      "content": {
+        "fr": "une table pour deux",
+        "question": "What does this mean?",
+        "options": [
+          "The bill, please",
+          "A table for two",
+          "A glass of water",
+          "A table for four"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "n": 5,
+      "type": "reveal",
+      "kind": "image",
+      "file": "05-reveal.jpg",
+      "content": {
+        "answer_label": "B",
+        "fr": "une table pour deux",
+        "pron": "oon TAH-bluh poor DUH",
+        "en": "A table for two",
+        "note": [
+          "Change deux to trois for three people.",
+          "Add près de la fenêtre = near the window."
+        ],
+        "cta": "Watch our latest Reel for more everyday French",
+        "teaser": "Next: je suis en retard (I'm late)"
+      }
+    }
+  ],
+  "source": "ig-stories/sequences/une-table-pour-deux-01.json",
+  "api_limits": [
+    "Stories are single-media: each slide is posted as its own Story.",
+    "The Instagram API cannot add stickers (poll, quiz, link, question) or captions to Stories.",
+    "The API has no native scheduling: this project's scheduled workflow publishes at publish_at."
+  ],
+  "manual_steps": [
+    "Optional: post the quiz slide by hand in the Instagram app and add the native Quiz sticker (options from the quiz slide, correct answer set) instead of the text-reply version. Sticker taps are the strongest engagement signal on Stories.",
+    "Optional: add a Link sticker to the last Story by hand if you want a tappable link to the free lesson."
+  ]
+}

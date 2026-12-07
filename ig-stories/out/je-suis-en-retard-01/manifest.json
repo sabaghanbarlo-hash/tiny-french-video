@@ -1,0 +1,187 @@
+{
+  "id": "je-suis-en-retard-01",
+  "title": "je suis en retard - I'm late",
+  "level": "A1",
+  "order": 50,
+  "approved": true,
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-17T14:00:00+00:00",
+  "timezone": "UTC",
+  "ready_to_publish": true,
+  "qc": {
+    "errors": [],
+    "warnings": [
+      "clip is 12.5s (target 5-12s)"
+    ],
+    "checks": [
+      {
+        "check": "example sentence contains the target word",
+        "ok": true
+      },
+      {
+        "check": "conversation uses the target word",
+        "ok": true
+      },
+      {
+        "check": "quiz has 3-4 unique options and exactly one valid correct answer",
+        "ok": true
+      },
+      {
+        "check": "quiz correct option equals the taught meaning",
+        "ok": true
+      },
+      {
+        "check": "reveal slide matches the quiz answer",
+        "ok": true
+      },
+      {
+        "check": "reveal slide repeats the same word",
+        "ok": true
+      },
+      {
+        "check": "audio transcript == subtitles (both generated from the same text)",
+        "ok": true
+      }
+    ],
+    "uncertain": [
+      "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+      "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+      "Level label A1 is a judgement call; there is no official CEFR word list."
+    ],
+    "notes": [
+      "Automated checks only prove internal consistency. They cannot prove the French is natural or correct.",
+      "Pronunciation hints are approximate English-style respellings and were not machine-checked."
+    ],
+    "french_verified": false,
+    "status": "ready"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "type": "intro",
+      "kind": "image",
+      "file": "01-intro.jpg",
+      "content": {
+        "kicker": "Today's tiny word",
+        "headline": [
+          "How do you say",
+          "“I'm late”",
+          "in French?"
+        ],
+        "sub": "Tap to find out"
+      }
+    },
+    {
+      "n": 2,
+      "type": "word",
+      "kind": "image",
+      "file": "02-word.jpg",
+      "content": {
+        "fr": "je suis en retard",
+        "pron": "zhuh swee zon ruh-TAR",
+        "en": "I'm late",
+        "pos": "phrase",
+        "example": {
+          "fr": "Je suis en retard pour le train !",
+          "pron": "zhuh swee zon ruh-TAR poor luh TRAN",
+          "en": "I'm late for the train!"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "type": "convo",
+      "kind": "video",
+      "file": "03-convo.mp4",
+      "poster": "03-convo-poster.jpg",
+      "duration": 12.5,
+      "size_mb": 0.44,
+      "audio": "real_voice",
+      "audio_transcript": [
+        "Je suis en retard !",
+        "Cours ! Le train part dans deux minutes.",
+        "Merci, à ce soir !"
+      ],
+      "subtitles": [
+        {
+          "fr": "Je suis en retard !",
+          "en": "I'm late!"
+        },
+        {
+          "fr": "Cours ! Le train part dans deux minutes.",
+          "en": "Run! The train leaves in two minutes."
+        },
+        {
+          "fr": "Merci, à ce soir !",
+          "en": "Thanks, see you tonight!"
+        }
+      ],
+      "content": {
+        "scene": "station",
+        "title": "Je suis en retard · I'm late",
+        "lines": [
+          {
+            "speaker": "Adrien",
+            "fr": "Je suis en retard !",
+            "en": "I'm late!"
+          },
+          {
+            "speaker": "Marinette",
+            "fr": "Cours ! Le train part dans deux minutes.",
+            "en": "Run! The train leaves in two minutes."
+          },
+          {
+            "speaker": "Adrien",
+            "fr": "Merci, à ce soir !",
+            "en": "Thanks, see you tonight!"
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "quiz",
+      "kind": "image",
+      "file": "04-quiz.jpg",
+      "content": {
+        "fr": "je suis en retard",
+        "question": "What does this mean?",
+        "options": [
+          "I'm lost",
+          "I'm tired",
+          "I'm late",
+          "I'm sorry"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "n": 5,
+      "type": "reveal",
+      "kind": "image",
+      "file": "05-reveal.jpg",
+      "content": {
+        "answer_label": "C",
+        "fr": "je suis en retard",
+        "pron": "zhuh swee zon ruh-TAR",
+        "en": "I'm late",
+        "note": [
+          "Retard means delay. Être en retard = to be late.",
+          "The opposite: je suis à l'heure = I'm on time."
+        ],
+        "cta": "Watch our latest Reel for more everyday French",
+        "teaser": "Next: c'est très beau (it's very beautiful)"
+      }
+    }
+  ],
+  "source": "ig-stories/sequences/je-suis-en-retard-01.json",
+  "api_limits": [
+    "Stories are single-media: each slide is posted as its own Story.",
+    "The Instagram API cannot add stickers (poll, quiz, link, question) or captions to Stories.",
+    "The API has no native scheduling: this project's scheduled workflow publishes at publish_at."
+  ],
+  "manual_steps": [
+    "Optional: post the quiz slide by hand in the Instagram app and add the native Quiz sticker (options from the quiz slide, correct answer set) instead of the text-reply version. Sticker taps are the strongest engagement signal on Stories.",
+    "Optional: add a Link sticker to the last Story by hand if you want a tappable link to the free lesson."
+  ]
+}

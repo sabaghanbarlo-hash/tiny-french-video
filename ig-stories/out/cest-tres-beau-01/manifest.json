@@ -1,0 +1,185 @@
+{
+  "id": "cest-tres-beau-01",
+  "title": "c'est très beau - it's very beautiful",
+  "level": "A1",
+  "order": 51,
+  "approved": true,
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-18T14:00:00+00:00",
+  "timezone": "UTC",
+  "ready_to_publish": true,
+  "qc": {
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "check": "example sentence contains the target word",
+        "ok": true
+      },
+      {
+        "check": "conversation uses the target word",
+        "ok": true
+      },
+      {
+        "check": "quiz has 3-4 unique options and exactly one valid correct answer",
+        "ok": true
+      },
+      {
+        "check": "quiz correct option equals the taught meaning",
+        "ok": true
+      },
+      {
+        "check": "reveal slide matches the quiz answer",
+        "ok": true
+      },
+      {
+        "check": "reveal slide repeats the same word",
+        "ok": true
+      },
+      {
+        "check": "audio transcript == subtitles (both generated from the same text)",
+        "ok": true
+      }
+    ],
+    "uncertain": [
+      "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+      "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+      "Level label A1 is a judgement call; there is no official CEFR word list."
+    ],
+    "notes": [
+      "Automated checks only prove internal consistency. They cannot prove the French is natural or correct.",
+      "Pronunciation hints are approximate English-style respellings and were not machine-checked."
+    ],
+    "french_verified": false,
+    "status": "ready"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "type": "intro",
+      "kind": "image",
+      "file": "01-intro.jpg",
+      "content": {
+        "kicker": "Today's tiny word",
+        "headline": [
+          "How do you say",
+          "“It's very beautiful”",
+          "in French?"
+        ],
+        "sub": "Tap to find out"
+      }
+    },
+    {
+      "n": 2,
+      "type": "word",
+      "kind": "image",
+      "file": "02-word.jpg",
+      "content": {
+        "fr": "c'est très beau",
+        "pron": "say tray BOH",
+        "en": "it's very beautiful",
+        "pos": "phrase",
+        "example": {
+          "fr": "Paris, c'est très beau !",
+          "pron": "pa-REE say tray BOH",
+          "en": "Paris is very beautiful!"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "type": "convo",
+      "kind": "video",
+      "file": "03-convo.mp4",
+      "poster": "03-convo-poster.jpg",
+      "duration": 10.4,
+      "size_mb": 0.42,
+      "audio": "real_voice",
+      "audio_transcript": [
+        "Regarde le parc !",
+        "Oh, c'est très beau !",
+        "J'adore cet endroit."
+      ],
+      "subtitles": [
+        {
+          "fr": "Regarde le parc !",
+          "en": "Look at the park!"
+        },
+        {
+          "fr": "Oh, c'est très beau !",
+          "en": "Oh, it's very beautiful!"
+        },
+        {
+          "fr": "J'adore cet endroit.",
+          "en": "I love this place."
+        }
+      ],
+      "content": {
+        "scene": "park",
+        "title": "C'est très beau · It's very beautiful",
+        "lines": [
+          {
+            "speaker": "Marinette",
+            "fr": "Regarde le parc !",
+            "en": "Look at the park!"
+          },
+          {
+            "speaker": "Adrien",
+            "fr": "Oh, c'est très beau !",
+            "en": "Oh, it's very beautiful!"
+          },
+          {
+            "speaker": "Marinette",
+            "fr": "J'adore cet endroit.",
+            "en": "I love this place."
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "quiz",
+      "kind": "image",
+      "file": "04-quiz.jpg",
+      "content": {
+        "fr": "c'est très beau",
+        "question": "What does this mean?",
+        "options": [
+          "It's very expensive",
+          "It's very beautiful",
+          "It's very far",
+          "It's very small"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "n": 5,
+      "type": "reveal",
+      "kind": "image",
+      "file": "05-reveal.jpg",
+      "content": {
+        "answer_label": "B",
+        "fr": "c'est très beau",
+        "pron": "say tray BOH",
+        "en": "It's very beautiful",
+        "note": [
+          "Feminine nouns take belle: la ville est très belle.",
+          "Très means very."
+        ],
+        "cta": "Watch our latest Reel for more everyday French",
+        "teaser": "Next: bonne chance (good luck)"
+      }
+    }
+  ],
+  "source": "ig-stories/sequences/cest-tres-beau-01.json",
+  "api_limits": [
+    "Stories are single-media: each slide is posted as its own Story.",
+    "The Instagram API cannot add stickers (poll, quiz, link, question) or captions to Stories.",
+    "The API has no native scheduling: this project's scheduled workflow publishes at publish_at."
+  ],
+  "manual_steps": [
+    "Optional: post the quiz slide by hand in the Instagram app and add the native Quiz sticker (options from the quiz slide, correct answer set) instead of the text-reply version. Sticker taps are the strongest engagement signal on Stories.",
+    "Optional: add a Link sticker to the last Story by hand if you want a tappable link to the free lesson."
+  ]
+}

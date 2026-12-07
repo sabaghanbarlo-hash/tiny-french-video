@@ -1,0 +1,185 @@
+{
+  "id": "tout-droit-01",
+  "title": "tout droit - straight ahead",
+  "level": "A1",
+  "order": 53,
+  "approved": true,
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-07 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-20T14:00:00+00:00",
+  "timezone": "UTC",
+  "ready_to_publish": true,
+  "qc": {
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "check": "example sentence contains the target word",
+        "ok": true
+      },
+      {
+        "check": "conversation uses the target word",
+        "ok": true
+      },
+      {
+        "check": "quiz has 3-4 unique options and exactly one valid correct answer",
+        "ok": true
+      },
+      {
+        "check": "quiz correct option equals the taught meaning",
+        "ok": true
+      },
+      {
+        "check": "reveal slide matches the quiz answer",
+        "ok": true
+      },
+      {
+        "check": "reveal slide repeats the same word",
+        "ok": true
+      },
+      {
+        "check": "audio transcript == subtitles (both generated from the same text)",
+        "ok": true
+      }
+    ],
+    "uncertain": [
+      "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+      "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+      "Level label A1 is a judgement call; there is no official CEFR word list."
+    ],
+    "notes": [
+      "Automated checks only prove internal consistency. They cannot prove the French is natural or correct.",
+      "Pronunciation hints are approximate English-style respellings and were not machine-checked."
+    ],
+    "french_verified": false,
+    "status": "ready"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "type": "intro",
+      "kind": "image",
+      "file": "01-intro.jpg",
+      "content": {
+        "kicker": "Today's tiny word",
+        "headline": [
+          "How do you say",
+          "“Straight ahead”",
+          "in French?"
+        ],
+        "sub": "Tap to find out"
+      }
+    },
+    {
+      "n": 2,
+      "type": "word",
+      "kind": "image",
+      "file": "02-word.jpg",
+      "content": {
+        "fr": "tout droit",
+        "pron": "too DRWAH",
+        "en": "straight ahead",
+        "pos": "phrase",
+        "example": {
+          "fr": "Allez tout droit.",
+          "pron": "a-lay too DRWAH",
+          "en": "Go straight ahead."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "type": "convo",
+      "kind": "video",
+      "file": "03-convo.mp4",
+      "poster": "03-convo-poster.jpg",
+      "duration": 12.0,
+      "size_mb": 0.48,
+      "audio": "real_voice",
+      "audio_transcript": [
+        "Pardon, la gare, s'il vous plaît ?",
+        "Allez tout droit, puis à gauche.",
+        "Merci beaucoup !"
+      ],
+      "subtitles": [
+        {
+          "fr": "Pardon, la gare, s'il vous plaît ?",
+          "en": "Excuse me, the station, please?"
+        },
+        {
+          "fr": "Allez tout droit, puis à gauche.",
+          "en": "Go straight ahead, then left."
+        },
+        {
+          "fr": "Merci beaucoup !",
+          "en": "Thank you very much!"
+        }
+      ],
+      "content": {
+        "scene": "street",
+        "title": "Tout droit · Straight ahead",
+        "lines": [
+          {
+            "speaker": "Adrien",
+            "fr": "Pardon, la gare, s'il vous plaît ?",
+            "en": "Excuse me, the station, please?"
+          },
+          {
+            "speaker": "Marinette",
+            "fr": "Allez tout droit, puis à gauche.",
+            "en": "Go straight ahead, then left."
+          },
+          {
+            "speaker": "Adrien",
+            "fr": "Merci beaucoup !",
+            "en": "Thank you very much!"
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "quiz",
+      "kind": "image",
+      "file": "04-quiz.jpg",
+      "content": {
+        "fr": "tout droit",
+        "question": "What does this mean?",
+        "options": [
+          "On the left",
+          "On the right",
+          "Straight ahead",
+          "Over there"
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "n": 5,
+      "type": "reveal",
+      "kind": "image",
+      "file": "05-reveal.jpg",
+      "content": {
+        "answer_label": "C",
+        "fr": "tout droit",
+        "pron": "too DRWAH",
+        "en": "Straight ahead",
+        "note": [
+          "Other directions: à gauche = left, à droite = right.",
+          "Tout droit often follows the verb aller (to go)."
+        ],
+        "cta": "Watch our latest Reel for more everyday French",
+        "teaser": "Next: bon voyage (have a good trip)"
+      }
+    }
+  ],
+  "source": "ig-stories/sequences/tout-droit-01.json",
+  "api_limits": [
+    "Stories are single-media: each slide is posted as its own Story.",
+    "The Instagram API cannot add stickers (poll, quiz, link, question) or captions to Stories.",
+    "The API has no native scheduling: this project's scheduled workflow publishes at publish_at."
+  ],
+  "manual_steps": [
+    "Optional: post the quiz slide by hand in the Instagram app and add the native Quiz sticker (options from the quiz slide, correct answer set) instead of the text-reply version. Sticker taps are the strongest engagement signal on Stories.",
+    "Optional: add a Link sticker to the last Story by hand if you want a tappable link to the free lesson."
+  ]
+}

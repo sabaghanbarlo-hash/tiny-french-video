@@ -398,5 +398,145 @@
     "ready_to_publish": true,
     "publish_at": "2026-12-07T14:00:00+00:00",
     "status": "ready"
+  },
+  {
+    "id": "bonne-soiree-01",
+    "title": "bonne soirée - have a nice evening",
+    "level": "A1",
+    "order": 41,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-08T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "a-tout-a-lheure-01",
+    "title": "à tout à l'heure - see you later",
+    "level": "A1",
+    "order": 42,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-09T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "sil-te-plait-01",
+    "title": "s'il te plaît - please",
+    "level": "A1",
+    "order": 43,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-10T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "jai-besoin-daide-01",
+    "title": "j'ai besoin d'aide - I need help",
+    "level": "A1",
+    "order": 44,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-11T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "je-suis-desole-01",
+    "title": "je suis désolé - I'm sorry",
+    "level": "A1",
+    "order": 45,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-12T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "cest-bon-01",
+    "title": "c'est bon - it's good",
+    "level": "A1",
+    "order": 46,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-13T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "jai-chaud-01",
+    "title": "j'ai chaud - I'm hot",
+    "level": "A1",
+    "order": 47,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-14T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "jai-froid-01",
+    "title": "j'ai froid - I'm cold",
+    "level": "A1",
+    "order": 48,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-15T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "une-table-pour-deux-01",
+    "title": "une table pour deux - a table for two",
+    "level": "A1",
+    "order": 49,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-16T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "je-suis-en-retard-01",
+    "title": "je suis en retard - I'm late",
+    "level": "A1",
+    "order": 50,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-17T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "cest-tres-beau-01",
+    "title": "c'est très beau - it's very beautiful",
+    "level": "A1",
+    "order": 51,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-18T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "bonne-chance-01",
+    "title": "bonne chance - good luck",
+    "level": "A1",
+    "order": 52,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-19T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "tout-droit-01",
+    "title": "tout droit - straight ahead",
+    "level": "A1",
+    "order": 53,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-20T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "bon-voyage-01",
+    "title": "bon voyage - have a good trip",
+    "level": "A1",
+    "order": 54,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-21T14:00:00+00:00",
+    "status": "ready"
   }
 ]
