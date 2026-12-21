@@ -538,5 +538,145 @@
     "ready_to_publish": true,
     "publish_at": "2026-12-21T14:00:00+00:00",
     "status": "ready"
+  },
+  {
+    "id": "il-neige-01",
+    "title": "il neige - it's snowing",
+    "level": "A1",
+    "order": 55,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-22T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "un-cadeau-01",
+    "title": "un cadeau - a gift",
+    "level": "A1",
+    "order": 56,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-23T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "joyeux-noel-01",
+    "title": "joyeux Noël - merry Christmas",
+    "level": "A1",
+    "order": 57,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-24T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "merci-beaucoup-01",
+    "title": "merci beaucoup - thank you very much",
+    "level": "A1",
+    "order": 58,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-25T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "avec-plaisir-01",
+    "title": "avec plaisir - with pleasure",
+    "level": "A1",
+    "order": 59,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-26T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "jai-compris-01",
+    "title": "j'ai compris - I understood",
+    "level": "A1",
+    "order": 60,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-27T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "repetez-sil-vous-plait-01",
+    "title": "répétez, s'il vous plaît - please repeat",
+    "level": "A1",
+    "order": 61,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-28T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "plus-lentement-01",
+    "title": "plus lentement - more slowly",
+    "level": "A1",
+    "order": 62,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-29T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "je-suis-content-01",
+    "title": "je suis content - I'm happy",
+    "level": "A1",
+    "order": 63,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-30T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "bonne-annee-01",
+    "title": "bonne année - happy new year",
+    "level": "A1",
+    "order": 64,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2026-12-31T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "joyeux-anniversaire-01",
+    "title": "joyeux anniversaire - happy birthday",
+    "level": "A1",
+    "order": 65,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-01T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "je-taime-01",
+    "title": "je t'aime - I love you",
+    "level": "A1",
+    "order": 66,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-02T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "jhabite-a-paris-01",
+    "title": "j'habite à Paris - I live in Paris",
+    "level": "A1",
+    "order": 67,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-03T14:00:00+00:00",
+    "status": "ready"
+  },
+  {
+    "id": "il-pleut-01",
+    "title": "il pleut - it's raining",
+    "level": "A1",
+    "order": 68,
+    "approved": true,
+    "ready_to_publish": true,
+    "publish_at": "2027-01-04T14:00:00+00:00",
+    "status": "ready"
   }
 ]
