@@ -1,0 +1,86 @@
+{
+  "id": "avec-plaisir-01",
+  "order": 59,
+  "title": "avec plaisir - with pleasure",
+  "level": "A1",
+  "scene": "cafe",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“With pleasure”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "avec plaisir",
+      "pron": "a-vek play-ZEER",
+      "en": "with pleasure",
+      "pos": "phrase",
+      "example": {
+        "fr": "Un café ? Avec plaisir !",
+        "pron": "un ka-FAY a-vek play-ZEER",
+        "en": "A coffee? With pleasure!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "cafe",
+      "title": "Avec plaisir · With pleasure",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Tu veux un thé ?",
+          "en": "Do you want a tea?"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Avec plaisir !",
+          "en": "With pleasure!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Voilà !",
+          "en": "Here you go!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "avec plaisir",
+      "question": "What does this mean?",
+      "options": [
+        "Without sugar",
+        "With pleasure",
+        "Very quickly",
+        "Not today"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "avec plaisir",
+      "pron": "a-vek play-ZEER",
+      "en": "With pleasure",
+      "note": [
+        "Use it to say yes happily, or as you're welcome.",
+        "More lively than just oui."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: j'ai compris (I understood)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-26T14:00:00+00:00"
+}

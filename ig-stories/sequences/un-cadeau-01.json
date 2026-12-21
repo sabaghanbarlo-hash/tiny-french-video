@@ -1,0 +1,86 @@
+{
+  "id": "un-cadeau-01",
+  "order": 56,
+  "title": "un cadeau - a gift",
+  "level": "A1",
+  "scene": "apartment",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“A gift”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "un cadeau",
+      "pron": "un ka-DOH",
+      "en": "a gift",
+      "pos": "phrase",
+      "example": {
+        "fr": "Un cadeau pour toi !",
+        "pron": "un ka-DOH poor TWAH",
+        "en": "A gift for you!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "apartment",
+      "title": "Un cadeau · A gift",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "J'ai un cadeau pour toi !",
+          "en": "I have a gift for you!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Pour moi ? Merci !",
+          "en": "For me? Thanks!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Ouvre-le !",
+          "en": "Open it!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "un cadeau",
+      "question": "What does this mean?",
+      "options": [
+        "A cake",
+        "A ticket",
+        "A gift",
+        "A card"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "fr": "un cadeau",
+      "pron": "un ka-DOH",
+      "en": "A gift",
+      "note": [
+        "Cadeau is masculine: un cadeau, des cadeaux.",
+        "Gift wrap is du papier cadeau."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: joyeux Noël (merry Christmas)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-23T14:00:00+00:00"
+}

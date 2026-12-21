@@ -1,0 +1,86 @@
+{
+  "id": "plus-lentement-01",
+  "order": 62,
+  "title": "plus lentement - more slowly",
+  "level": "A1",
+  "scene": "classroom",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“More slowly”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "plus lentement",
+      "pron": "plew lont-MON",
+      "en": "more slowly",
+      "pos": "phrase",
+      "example": {
+        "fr": "Parlez plus lentement, s'il vous plaît.",
+        "pron": "par-LAY plew lont-MON seel voo PLAY",
+        "en": "Speak more slowly, please."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "classroom",
+      "title": "Plus lentement · More slowly",
+      "lines": [
+        {
+          "speaker": "Adrien",
+          "fr": "Tu parles trop vite !",
+          "en": "You talk too fast!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Pardon. Plus lentement ?",
+          "en": "Sorry. More slowly?"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Oui, merci !",
+          "en": "Yes, thanks!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "plus lentement",
+      "question": "What does this mean?",
+      "options": [
+        "More loudly",
+        "More often",
+        "More slowly",
+        "More money"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "fr": "plus lentement",
+      "pron": "plew lont-MON",
+      "en": "More slowly",
+      "note": [
+        "Plus means more. Lentement means slowly.",
+        "Combine: répétez plus lentement, s'il vous plaît."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: je suis content (I'm happy)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-29T14:00:00+00:00"
+}

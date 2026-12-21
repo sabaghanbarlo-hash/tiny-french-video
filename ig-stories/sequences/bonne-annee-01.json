@@ -1,0 +1,86 @@
+{
+  "id": "bonne-annee-01",
+  "order": 64,
+  "title": "bonne année - happy new year",
+  "level": "A1",
+  "scene": "street",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“Happy new year”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "bonne année",
+      "pron": "bun a-NAY",
+      "en": "happy new year",
+      "pos": "phrase",
+      "example": {
+        "fr": "Bonne année, tout le monde !",
+        "pron": "bun a-NAY too luh MOND",
+        "en": "Happy new year, everyone!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "street",
+      "title": "Bonne année · Happy new year",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Bonne année, Adrien !",
+          "en": "Happy new year, Adrien!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Bonne année, Marinette !",
+          "en": "Happy new year, Marinette!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Et bonne santé !",
+          "en": "And good health!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "bonne année",
+      "question": "What does this mean?",
+      "options": [
+        "Merry Christmas",
+        "Happy new year",
+        "Happy birthday",
+        "Good evening"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "bonne année",
+      "pron": "bun a-NAY",
+      "en": "Happy new year",
+      "note": [
+        "Often followed by et bonne santé = and good health.",
+        "In France it's said all through January."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: joyeux anniversaire (happy birthday)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-31T14:00:00+00:00"
+}

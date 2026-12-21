@@ -1,0 +1,86 @@
+{
+  "id": "je-suis-content-01",
+  "order": 63,
+  "title": "je suis content - I'm happy",
+  "level": "A1",
+  "scene": "park",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I'm happy”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "je suis content",
+      "pron": "zhuh swee kon-TON",
+      "en": "I'm happy",
+      "pos": "phrase",
+      "example": {
+        "fr": "Je suis content de te voir !",
+        "pron": "zhuh swee kon-TON duh tuh VWAR",
+        "en": "I'm happy to see you!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "park",
+      "title": "Je suis content · I'm happy",
+      "lines": [
+        {
+          "speaker": "Adrien",
+          "fr": "Je suis content de te voir !",
+          "en": "I'm happy to see you!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Moi aussi !",
+          "en": "Me too!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Allons au parc.",
+          "en": "Let's go to the park."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "je suis content",
+      "question": "What does this mean?",
+      "options": [
+        "I'm sad",
+        "I'm happy",
+        "I'm angry",
+        "I'm sleepy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "je suis content",
+      "pron": "zhuh swee kon-TON",
+      "en": "I'm happy",
+      "note": [
+        "A woman writes je suis contente. It sounds the same.",
+        "Another word for happy: heureux / heureuse."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: bonne année (happy new year)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-30T14:00:00+00:00"
+}

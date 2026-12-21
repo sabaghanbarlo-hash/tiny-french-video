@@ -1,0 +1,86 @@
+{
+  "id": "joyeux-anniversaire-01",
+  "order": 65,
+  "title": "joyeux anniversaire - happy birthday",
+  "level": "A1",
+  "scene": "apartment",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“Happy birthday”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "joyeux anniversaire",
+      "pron": "zhwa-YUH a-nee-vair-SAIR",
+      "en": "happy birthday",
+      "pos": "phrase",
+      "example": {
+        "fr": "Joyeux anniversaire, Marinette !",
+        "pron": "zhwa-YUH a-nee-vair-SAIR ma-ree-NET",
+        "en": "Happy birthday, Marinette!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "apartment",
+      "title": "Joyeux anniversaire · Happy birthday",
+      "lines": [
+        {
+          "speaker": "Adrien",
+          "fr": "Joyeux anniversaire, Marinette !",
+          "en": "Happy birthday, Marinette!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Merci ! Tu as fait un gâteau ?",
+          "en": "Thanks! Did you make a cake?"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Oui, au chocolat !",
+          "en": "Yes, a chocolate one!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "joyeux anniversaire",
+      "question": "What does this mean?",
+      "options": [
+        "Welcome back",
+        "Congratulations",
+        "Happy birthday",
+        "Happy holidays"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "fr": "joyeux anniversaire",
+      "pron": "zhwa-YUH a-nee-vair-SAIR",
+      "en": "Happy birthday",
+      "note": [
+        "Anniversaire also means anniversary.",
+        "Casual short version: bon anniv' !"
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: je t'aime (I love you)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2027-01-01T14:00:00+00:00"
+}

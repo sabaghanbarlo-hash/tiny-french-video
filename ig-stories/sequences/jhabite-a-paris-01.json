@@ -1,0 +1,86 @@
+{
+  "id": "jhabite-a-paris-01",
+  "order": 67,
+  "title": "j'habite à Paris - I live in Paris",
+  "level": "A1",
+  "scene": "street",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I live in Paris”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "j'habite à Paris",
+      "pron": "zha-BEET a pa-REE",
+      "en": "I live in Paris",
+      "pos": "phrase",
+      "example": {
+        "fr": "J'habite à Paris depuis deux ans.",
+        "pron": "zha-BEET a pa-REE duh-PWEE duh ZON",
+        "en": "I've lived in Paris for two years."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "street",
+      "title": "J'habite à paris · I live in Paris",
+      "lines": [
+        {
+          "speaker": "Adrien",
+          "fr": "Tu habites où ?",
+          "en": "Where do you live?"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "J'habite à Paris !",
+          "en": "I live in Paris!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Moi aussi !",
+          "en": "Me too!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "j'habite à Paris",
+      "question": "What does this mean?",
+      "options": [
+        "I work in Paris",
+        "I'm going to Paris",
+        "I live in Paris",
+        "I love Paris"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "reveal",
+      "answer_label": "C",
+      "fr": "j'habite à Paris",
+      "pron": "zha-BEET a pa-REE",
+      "en": "I live in Paris",
+      "note": [
+        "Swap Paris for any city: j'habite à Lyon.",
+        "For countries use en or au: j'habite en France."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: il pleut (it's raining)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2027-01-03T14:00:00+00:00"
+}

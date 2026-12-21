@@ -1,0 +1,86 @@
+{
+  "id": "il-neige-01",
+  "order": 55,
+  "title": "il neige - it's snowing",
+  "level": "A1",
+  "scene": "street",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's snowing”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "il neige",
+      "pron": "eel NEZH",
+      "en": "it's snowing",
+      "pos": "phrase",
+      "example": {
+        "fr": "Il neige à Paris !",
+        "pron": "eel NEZH a pa-REE",
+        "en": "It's snowing in Paris!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "street",
+      "title": "Il neige · It's snowing",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Regarde ! Il neige !",
+          "en": "Look! It's snowing!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "C'est magnifique !",
+          "en": "It's magnificent!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Allons dehors !",
+          "en": "Let's go outside!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "il neige",
+      "question": "What does this mean?",
+      "options": [
+        "It's raining",
+        "It's snowing",
+        "It's sunny",
+        "It's windy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "il neige",
+      "pron": "eel NEZH",
+      "en": "It's snowing",
+      "note": [
+        "Neige is snow, and il neige is the verb.",
+        "Rain works the same way: il pleut."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: un cadeau (a gift)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2026-12-22T14:00:00+00:00"
+}

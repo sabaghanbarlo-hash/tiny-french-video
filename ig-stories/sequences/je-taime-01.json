@@ -1,0 +1,86 @@
+{
+  "id": "je-taime-01",
+  "order": 66,
+  "title": "je t'aime - I love you",
+  "level": "A1",
+  "scene": "apartment",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“I love you”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "je t'aime",
+      "pron": "zhuh TEM",
+      "en": "I love you",
+      "pos": "phrase",
+      "example": {
+        "fr": "Je t'aime, maman !",
+        "pron": "zhuh TEM ma-MON",
+        "en": "I love you, mom!"
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "apartment",
+      "title": "Je t'aime · I love you",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Je téléphone à ma mère.",
+          "en": "I'm calling my mom."
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "Dis-lui bonjour !",
+          "en": "Say hi to her!"
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Maman ? Je t'aime !",
+          "en": "Mom? I love you!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "je t'aime",
+      "question": "What does this mean?",
+      "options": [
+        "I miss you",
+        "I love you",
+        "I thank you",
+        "I know you"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "reveal",
+      "answer_label": "B",
+      "fr": "je t'aime",
+      "pron": "zhuh TEM",
+      "en": "I love you",
+      "note": [
+        "Je t'aime is strong: for partners and family.",
+        "To a friend: je t'aime bien = I really like you."
+      ],
+      "cta": "Watch our latest Reel for more everyday French",
+      "teaser": "Next: j'habite à Paris (I live in Paris)"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2027-01-02T14:00:00+00:00"
+}

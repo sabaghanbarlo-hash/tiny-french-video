@@ -1,0 +1,85 @@
+{
+  "id": "il-pleut-01",
+  "order": 68,
+  "title": "il pleut - it's raining",
+  "level": "A1",
+  "scene": "street",
+  "approved": true,
+  "uncertain": [
+    "Dialogue, example sentence and notes were written by AI and have NOT been checked by a native French speaker.",
+    "Pronunciation hints are approximate English-style respellings (capitals = stressed syllable), not IPA, and were not machine-checked.",
+    "Level label A1 is a judgement call; there is no official CEFR word list."
+  ],
+  "slides": [
+    {
+      "type": "intro",
+      "kicker": "Today's tiny word",
+      "headline": [
+        "How do you say",
+        "“It's raining”",
+        "in French?"
+      ],
+      "sub": "Tap to find out"
+    },
+    {
+      "type": "word",
+      "fr": "il pleut",
+      "pron": "eel PLUH",
+      "en": "it's raining",
+      "pos": "phrase",
+      "example": {
+        "fr": "Il pleut aujourd'hui.",
+        "pron": "eel PLUH o-zhoor-DWEE",
+        "en": "It's raining today."
+      }
+    },
+    {
+      "type": "convo",
+      "scene": "street",
+      "title": "Il pleut · It's raining",
+      "lines": [
+        {
+          "speaker": "Marinette",
+          "fr": "Il pleut encore !",
+          "en": "It's raining again!"
+        },
+        {
+          "speaker": "Adrien",
+          "fr": "J'ai un parapluie.",
+          "en": "I have an umbrella."
+        },
+        {
+          "speaker": "Marinette",
+          "fr": "Super !",
+          "en": "Great!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "fr": "il pleut",
+      "question": "What does this mean?",
+      "options": [
+        "It's cold",
+        "It's sunny",
+        "It's snowing",
+        "It's raining"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "reveal",
+      "answer_label": "D",
+      "fr": "il pleut",
+      "pron": "eel PLUH",
+      "en": "It's raining",
+      "note": [
+        "Pleuvoir is the verb. Il pleut = it rains.",
+        "Heavy rain: il pleut des cordes."
+      ],
+      "cta": "Watch our latest Reel for more everyday French"
+    }
+  ],
+  "reviewed_by": "Auto-approved at Saba's request on 2026-12-21 for hands-free daily posting (French written by Claude, not checked by a native speaker)",
+  "publish_at": "2027-01-04T14:00:00+00:00"
+}
